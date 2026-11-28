@@ -1,8 +1,8 @@
 {% extends "common.html" %}
     {% block content %}
     {% load static %}
-    <div class="container">
-        <h3>Welcome back, {{username}}</h3>
+    <div class="container py-4">
+        <h3>Welcome back, {{request.user.first_name}}</h3>
         
         <h1 class="text-center fs-4 my-4">Featured Products</h1>
             {% if products %}
@@ -22,6 +22,8 @@
                                     <span>&#8358;{{product.price}}</span>
                                     <span>{{product.quantity}}left</span>
                                 </p>
+
+                                <a href="" class="btn btn-sm btn-dark">Add to cart</a>
                             </div>
                         </div>
                         </a>

@@ -3,7 +3,9 @@
 
     <div class="container">
     <h1 class="text-center fs-4 my-4">Products</h1>
+        {% if request.user.is_staff %} 
         <a href="{% url "add-product" %}" class="btn btn-dark my-2">Add Product</a>
+        {% endif %}
         {% if products %}
             <div class="row">
                 {% for product in products %}
@@ -22,6 +24,9 @@
                                 <span>&#8358;{{product.price}}</span>
                                 <span>{{product.quantity}}left</span>
                             </p>
+
+                            <a href="" class="btn btn-sm btn-dark">Add to cart</a>
+
                         </div>
                     </div>
                     </a>
