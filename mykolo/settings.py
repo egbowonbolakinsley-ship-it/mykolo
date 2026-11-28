@@ -140,9 +140,19 @@ MEDIA_ROOT = BASE_DIR / "media"
 
 MAILERS = {
     "default": {
-        "BACKEND": "django.core.mail.backends.console.EmailBackend",
+        "BACKEND": "django.core.mail.backends.smtp.EmailBackend",
+        "OPTIONS": {
+            "host": "smtp.gmail.com",
+            "port": config("EMAIL_PORT"),
+            "username": config("EMAIL_USER"),
+            "password": config("EMAIL_PASSWORD"),
+            "use_tls": True,
+        },
     },
 }
 
 
 CRISPY_TEMPLATE_PACK = "bootstrap5"
+
+LOGIN_REDIRECT_URL="home"
+LOGOUT_REDIRECT_URL="login"
