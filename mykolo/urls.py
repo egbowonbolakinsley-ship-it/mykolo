@@ -18,6 +18,7 @@ Including another URLconf
 from django.contrib import admin
 from django.urls import path, include
 from productApp.views import homeView, aboutView, productView, singleProduct,addProductView, deleteProduct, editProduct, addProductSpec
+from accounts.views import signupView
 from django.conf import settings
 from django.conf.urls.static import static
 
@@ -33,6 +34,7 @@ urlpatterns = [
     path("edit-product/<int:id>/", editProduct, name="edit-product"),
     path("add-spec/<int:id>/", addProductSpec, name="add-spec"),
     path("accounts/", include("django.contrib.auth.urls")),
+    path("signup/", signupView, name="signup")
     
 ]
 

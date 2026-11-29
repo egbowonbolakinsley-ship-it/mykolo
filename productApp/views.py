@@ -91,6 +91,8 @@ def addProductView(request):
         form = ProductForm(request.POST, request.FILES)
         if form.is_valid():
             form.save()
+            messages.success(request, "Product added successfully.")
+        messages.error(request, "There was an error adding the product. Please check the form and try again.")
 
         return redirect("products")
 
@@ -117,6 +119,7 @@ def deleteProduct(request, id):
     
     
     product.delete()
+    messages.success(request, "Product deleted successfully.")
     return redirect("products")
 
 
@@ -131,7 +134,9 @@ def editProduct(request, id):
         form = ProductForm(request.POST, request.FILES, instance=product)
         if form.is_valid():
             form.save()
-        
+            messages.success(request, "Product updated successfully.")
+        else:
+            messages.error(request, "There was an error updating the product. Please check the form and try again.")
         return redirect("single-product", id)
             
     else:

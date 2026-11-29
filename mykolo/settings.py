@@ -40,6 +40,7 @@ INSTALLED_APPS = [
     "django.contrib.messages",
     "django.contrib.staticfiles",
     "productApp",
+    "accounts",
     'crispy_forms',
     "crispy_bootstrap5"
 ]
@@ -150,9 +151,11 @@ MAILERS = {
         },
     },
 }
+DEFAULT_FROM_EMAIL = f"MyKolo <{config('EMAIL_USER')}>"
 
 
 CRISPY_TEMPLATE_PACK = "bootstrap5"
 
 LOGIN_REDIRECT_URL="home"
 LOGOUT_REDIRECT_URL="login"
+

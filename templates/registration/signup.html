@@ -1,0 +1,20 @@
+{% extends "common.html" %}
+    {% block content %}
+    {% load crispy_forms_tags %}
+
+    <div class="container p-3">
+        <form action="" class="col-md-5 p-3 border m-auto" method="post" enctype="multipart/form-data">
+            {% csrf_token %}
+            <h3 class="text-center">Sign up</h3>
+            {{form|crispy}}
+            <button class="btn btn-dark w-100">Sign up</button>
+            <hr>
+            <div class="d-flex justify-content-between">
+                <a class="text-black">Already have an accounts?</a>
+                <a href="{% url "login" %}" class="text-black">Log in</a>
+            </div>
+        </form>
+    </div>
+    
+
+    {% endblock content %}

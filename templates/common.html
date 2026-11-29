@@ -50,6 +50,15 @@
             </div>
         </div>
     </nav>
+    {% if messages %}
+        <ul class="fixed-bottom ms-auto me-3 " style="list-style-type: none; width: fit-content;">
+        {% for message in messages %}
+            <li class="alert alert-{{ message.tags }}">{{ message }}</li>
+        {% endfor %}
+        </ul>
+    {% endif %}
+
+
 
     {% block content %}
     
