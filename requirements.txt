@@ -10,5 +10,5 @@ psycopg-binary==3.3.10
 sqlparse==0.6.0
 tzdata==2026.5
 whitenoise==6.5.0
-Cloudinary==2.17.0
-django-cloudinary-storage==0.3.0
+Cloudinary
+django-cloudinary-storage
