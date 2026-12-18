@@ -28,7 +28,7 @@ SECRET_KEY = config("SECRET_KEY")
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
  
-ALLOWED_HOSTS = ["mykolo-eyzyfcu6o-egbowon-kingsley.vercel.app/", "mykolo-h4npvzxhf-egbowon-kingsley.vercel.app/"]
+ALLOWED_HOSTS = ["mykolo-eyzyfcu6o-egbowon-kingsley.vercel.app", "mykolo-h4npvzxhf-egbowon-kingsley.vercel.app"]
 
 
 # Application definition
