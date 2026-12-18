@@ -28,7 +28,7 @@ SECRET_KEY = config("SECRET_KEY")
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
  
-ALLOWED_HOSTS = ["127.0.0.1", "mykolo-eyzyfcu6o-egbowon-kingsley.vercel.app", "mykolo.vercel.app", "mykolo.herokuapp.com"]
+ALLOWED_HOSTS = ["127.0.0.1", "mykolo-p7ie9j2rt-egbowon-kingsley.vercel.app", "mykolo-git-main-egbowon-kingsley.vercel.app"]
 
 
 # Application definition
