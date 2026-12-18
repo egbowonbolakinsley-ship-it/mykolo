@@ -28,7 +28,7 @@ SECRET_KEY = config("SECRET_KEY")
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
  
-ALLOWED_HOSTS = ["127.0.0.1", "mykolo-p7ie9j2rt-egbowon-kingsley.vercel.app", "mykolo-git-main-egbowon-kingsley.vercel.app"]
+ALLOWED_HOSTS = ["mykolo-git-main-egbowon-kingsley.vercel.app"]
 
 
 # Application definition
@@ -151,3 +151,4 @@ CRISPY_TEMPLATE_PACK = "bootstrap5"
 LOGIN_REDIRECT_URL="home"
 LOGOUT_REDIRECT_URL="login"
 
+WHITENOISE_USE_FINDERS = True
